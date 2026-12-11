@@ -1,0 +1,13 @@
+<template>
+    <lightning-card title="Open Pipeline by Stage" icon-name="standard:opportunity">
+        <div class="slds-p-around_medium">
+            <template if:true={rows}>
+                <lightning-datatable key-field="stage" data={rows} columns={columns} hide-checkbox-column>
+                </lightning-datatable>
+            </template>
+            <template if:true={error}>
+                <p class="slds-text-color_error">Could not load pipeline.</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>
