@@ -31,12 +31,22 @@ Apex (trigger, service, Queueable, HTTP callout), SOQL, Lightning Web Components
 
 ## Screenshots
 
-<img width="1917" height="966" alt="image" src="https://github.com/user-attachments/assets/3290d966-0f87-4c8f-b9cf-54f35ff43cca" />
-Lead score and rating
-<img width="1917" height="967" alt="image" src="https://github.com/user-attachments/assets/20465b81-294e-4ba5-8ae1-beba0ceb659f" />
-<img width="1895" height="967" alt="image" src="https://github.com/user-attachments/assets/6034646c-65fb-4eda-975e-6ecd4229477a" />
-Home page LWC
-<img width="1912" height="967" alt="image" src="https://github.com/user-attachments/assets/741254ef-ff1e-4471-9627-6d33ea07b52c" />
-Flow canvas
-<img width="1916" height="967" alt="image" src="https://github.com/user-attachments/assets/919d6119-badb-46ac-9249-b57928ee414a" />
-Tests 5/5
+![Lead score and rating](https://github.com/user-attachments/assets/3290d966-0f87-4c8f-b9cf-54f35ff43cca)
+
+*Lead score and rating*
+
+![Closed Won and Closed Lost](https://github.com/user-attachments/assets/20465b81-294e-4ba5-8ae1-beba0ceb659f)
+
+*Opportunities after the close rules ran*
+
+![Home page LWC](https://github.com/user-attachments/assets/6034646c-65fb-4eda-975e-6ecd4229477a)
+
+*Home page pipeline summary (LWC)*
+
+![Lead scoring flow](https://github.com/user-attachments/assets/741254ef-ff1e-4471-9627-6d33ea07b52c)
+
+*Record-triggered Flow setting Rating*
+
+![Tests](https://github.com/user-attachments/assets/919d6119-badb-46ac-9249-b57928ee414a)
+
+*5 Apex tests passing*
